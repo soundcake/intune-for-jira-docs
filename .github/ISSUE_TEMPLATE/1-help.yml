@@ -1,0 +1,19 @@
+name: Get help
+description: Ask a question or get a hand setting up Intune for Jira.
+title: "Help: "
+labels: ["support"]
+body:
+  - type: markdown
+    attributes:
+      value: Tell us what you're trying to do and we'll get you there. This page is public, so leave out secrets, tenant IDs and names of your people.
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need help with?
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Jira site (optional)
+      placeholder: your-site.atlassian.net

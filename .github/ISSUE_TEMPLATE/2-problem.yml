@@ -1,0 +1,23 @@
+name: Report a problem
+description: Something in Intune for Jira didn't work the way you expected.
+title: "Problem: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the page you were on and any message it showed. This page is public, so leave out secrets, tenant IDs and names of your people.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Jira site (optional)
+      placeholder: your-site.atlassian.net

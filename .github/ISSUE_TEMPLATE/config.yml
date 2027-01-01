@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private or security request
+    url: mailto:support@limevibelimited.com
+    about: Email us about anything private to your organization, or to report a security concern.
+  - name: Help pages
+    url: https://soundcake.github.io/intune-for-jira-docs/
+    about: Set-up guide, tips, security and privacy.

@@ -1,0 +1,15 @@
+name: Share an idea
+description: Tell us what would make Intune for Jira even better for your team.
+title: "Idea: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Intune for Jira to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How would it help your team?
